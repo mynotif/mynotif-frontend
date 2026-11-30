@@ -9,6 +9,10 @@ Frontend for MyNotif: Patient management app for nurses mobile first only.
 Backend is available via:
 <https://github.com/mynotif/mynotif-backend>
 
+## Design
+
+[Objectif design et maquette Essentiel validée pour OrdoPro](docs/design/README.md)
+
 ## Install
 ```sh
 npm ci
